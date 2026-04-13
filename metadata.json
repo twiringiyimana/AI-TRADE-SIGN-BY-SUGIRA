@@ -1,0 +1,6 @@
+{
+  "name": "SignalPro — Pocket Option Trading Signal Assistant",
+  "description": "An AI-powered trading signal application that analyzes market conditions using Gemini 2.5 Pro to provide high-confidence BUY/SELL signals for binary options and forex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
